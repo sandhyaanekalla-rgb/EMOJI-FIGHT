@@ -1,0 +1,42 @@
+body{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif
+    ;
+    color:orange;
+    background-color: black;
+}
+h1{
+    transform: rotate(-9deg);
+    font-style: italic;
+    text-shadow: 2px 2px 10px red;
+    padding: 20px;
+    margin: 30px;
+
+}
+
+#emoji
+{
+    font-size: 50px;
+    display:flex;
+    align-items: center;
+    justify-content: center;
+    background-color: bisque;
+}
+button
+{
+    background-color: orange;
+    color: white;
+    padding :20px;
+    border-radius: 50px;
+    margin: 20px;
+    font-size: 20px;
+    font-weight: bolder;
+    font-display: block;
+    font-style: italic;
+    text-align: center;
+   cursor: pointer;
+
+}
